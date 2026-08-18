@@ -1,0 +1,9 @@
+## Tested with Python 3.9.18
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+ruamel.yaml==0.19.1
+h5py==3.14.0
+torch==2.8.0
+torch-geometric==2.6.1

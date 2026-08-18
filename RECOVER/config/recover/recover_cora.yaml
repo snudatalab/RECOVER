@@ -1,0 +1,24 @@
+model:
+  method: recover
+  n_hidden: 256
+  n_layer: 3
+  act: relu
+  dropout: 0.5259493590423439
+  dprate: 0.10603257196539256
+  K: 8
+  alpha: 0.1
+  Init: PPR
+  clean_top_k: 100
+  max_iters: 10
+  sub_proto_num: 5
+  sub_proto_kmeans_iters: 10
+training:
+  lr: 0.01
+  weight_decay: 0.001
+  n_epochs: 200
+  inner_patience: 10
+  gamma_lr: 0.05
+  patience: 100
+  criterion: metric
+dataset:
+  sparse: true
